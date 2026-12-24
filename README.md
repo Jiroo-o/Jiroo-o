@@ -107,7 +107,6 @@ Custom STM32 bootloader enabling firmware updates over CAN bus without ST-Link.
 <!-- ACTIVITY:START -->
 ⭐ Starred [`RitOnchain/opentick`](https://github.com/RitOnchain/opentick) — Dec 20, 2026  
 ⭐ Starred [`bve/OpenOSC`](https://github.com/bve/OpenOSC) — Dec 13, 2026  
-⭐ Starred [`lichtblick-suite/lichtblick`](https://github.com/lichtblick-suite/lichtblick) — Nov 24, 2026  
 <!-- ACTIVITY:END -->
 
 </details>
